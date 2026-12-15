@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: gradio
-  version: "6.33.0"
+  version: "6.33.1"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 source:
   # PyPI sdist is currently not available for this release.
   url: https://github.com/gradio-app/gradio/archive/gradio@${{ version }}.tar.gz
-  sha256: 5f4681e911c118ae2afd71e25c4342fb658a594614bbf19dc50339a69f399ddb
+  sha256: 2eb41cd09646457a3cbe5a5a250ff9c110ebffca063cb2b72e2b5f26d26903ca
 
 build:
   noarch: python
