@@ -15,7 +15,7 @@ source:
 
 build:
   noarch: python
-  number: 0
+  number: 1
   script: bash "${RECIPE_DIR}/build.sh"
   python:
     entry_points:
@@ -57,7 +57,7 @@ requirements:
     - pytz >=2017.2
     - pyyaml >=5.0,<7.0
     - ruff >=0.9.3
-    - safehttpx >=0.1.7,<0.2.0
+    - safehttpx >=0.1.9,<0.2.0
     - semantic_version >=2.0,<3.0
     - starlette >=1.0.1,<2.0
     - tomlkit >=0.12.0,<0.15.0
@@ -93,7 +93,7 @@ requirements:
     - pytz >=2017.2
     - pyyaml >=5.0,<7.0
     - ruff >=0.9.3
-    - safehttpx >=0.1.7,<0.2.0
+    - safehttpx >=0.1.9,<0.2.0
     - semantic_version >=2.0,<3.0
     - starlette >=1.0.1,<2.0
     - tomlkit >=0.12.0,<0.15.0
